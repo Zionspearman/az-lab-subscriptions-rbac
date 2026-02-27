@@ -55,5 +55,5 @@ These tasks are fundamental for implementing governance, security, and access co
 
 ---
 
-**Created by:** [Your Name or Channel Name]  
+**Created by:** Zion Spearman  
 Use this repo to follow along with the video or build your own governance practice lab.
